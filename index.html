@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Brutus Hamburgueria — O hambúrguer que você respeita 🍔</title>
+  <meta name="description" content="Brutus Hamburgueria — Hambúrguer artesanal, ingredientes de qualidade, entrega rápida em Pinhais-PR. Peça pelo WhatsApp!" />
+  <meta property="og:title" content="Brutus Hamburgueria" />
+  <meta property="og:description" content="O hambúrguer que você respeita. Delivery em Pinhais-PR." />
+  <meta property="og:type" content="website" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:ital,wght@0,400;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ======================================================
+       NAVBAR
+  ====================================================== -->
+  <nav id="navbar" role="navigation" aria-label="Navegação principal">
+    <a href="#hero" class="nav-logo">BRUT<span>US</span></a>
+
+    <ul class="nav-links" role="list">
+      <li><a href="#cardapio">Cardápio</a></li>
+      <li><a href="#destaques">Destaques</a></li>
+      <li><a href="#diferenciais">Sobre</a></li>
+      <li><a href="#avaliacoes">Avaliações</a></li>
+      <li><a href="#contato">Contato</a></li>
+      <li>
+        <a href="#cardapio"
+           class="nav-cta"
+           data-wpp="true"
+           role="button"
+           aria-label="Pedir agora pelo WhatsApp">
+          <i class="fa-brands fa-whatsapp"></i> Pedir agora
+        </a>
+      </li>
+    </ul>
+
+    <button class="nav-toggle" aria-label="Abrir menu" aria-expanded="false">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </nav>
+
+  <!-- ======================================================
+       HERO
+  ====================================================== -->
+  <section id="hero" aria-label="Topo da página">
+    <div class="hero-bg" role="img" aria-label="Hambúrguer artesanal suculento"></div>
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content">
+      <div class="hero-badge">
+        <i class="fa-solid fa-fire"></i>
+        Pinhais-PR &nbsp;·&nbsp; Aberto até 22:30
+      </div>
+
+      <h1 class="hero-title display">
+        O hambúrguer<br />
+        que você<br />
+        <span class="highlight">respeita.</span>
+      </h1>
+
+      <p class="hero-subtitle">
+        Sabor insano, ingredientes de qualidade e entrega rápida.
+        Feito na hora, do jeitinho que tem que ser.
+      </p>
+
+      <div class="hero-actions">
+        <button class="btn btn-primary" data-wpp="true" aria-label="Pedir pelo WhatsApp">
+          <i class="fa-brands fa-whatsapp"></i>
+          Pedir pelo WhatsApp
+        </button>
+        <a href="#cardapio" class="btn btn-outline">
+          <i class="fa-solid fa-book-open"></i>
+          Ver cardápio
+        </a>
+      </div>
+    </div>
+
+    <div class="hero-scroll-hint" aria-hidden="true">
+      <span>Rolar</span>
+      <i class="fa-solid fa-chevron-down"></i>
+    </div>
+  </section>
+
+  <!-- ======================================================
+       CARDÁPIO
+  ====================================================== -->
+  <section id="cardapio" aria-labelledby="cardapio-title">
+    <div class="section-header reveal">
+      <span class="section-label">🍔 Nosso Cardápio</span>
+      <h2 class="section-title display" id="cardapio-title">
+        Escolha seu<br />favorito
+      </h2>
+      <p class="section-subtitle">Tudo feito com ingredientes frescos e muito amor (e calor)</p>
+    </div>
+
+    <div class="menu-grid">
+
+      <!-- Card 1: Brutus Smash -->
+      <article class="menu-card reveal reveal-delay-1" aria-label="Brutus Smash">
+        <div class="menu-card-img">
+          <img
+            src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=600&auto=format&fit=crop&q=80"
+            alt="Brutus Smash — hambúrguer artesanal"
+            loading="lazy"
+          />
+          <span class="menu-card-badge">+ Pedido</span>
+        </div>
+        <div class="menu-card-body">
+          <h3 class="menu-card-name display">Brutus Smash</h3>
+          <p class="menu-card-desc">Blend especial 180g, queijo cheddar derretido, bacon crocante, alface, tomate e molho da casa.</p>
+          <div class="menu-card-footer">
+            <div class="menu-card-price"><small>R$</small>38</div>
+            <button class="btn btn-primary btn-sm" data-item="Brutus Smash (R$ 38,00)" aria-label="Pedir Brutus Smash">
+              <i class="fa-brands fa-whatsapp"></i> Pedir agora
+            </button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Card 2: Crispy Beast -->
+      <article class="menu-card reveal reveal-delay-2" aria-label="Crispy Beast">
+        <div class="menu-card-img">
+          <img
+            src="https://images.unsplash.com/photo-1553979459-d2229ba7433b?w=600&auto=format&fit=crop&q=80"
+            alt="Crispy Beast — hambúrguer artesanal com frango crocante"
+            loading="lazy"
+          />
+        </div>
+        <div class="menu-card-body">
+          <h3 class="menu-card-name display">Crispy Beast</h3>
+          <p class="menu-card-desc">Frango empanado crocante, cream cheese, jalapeño, alho negro e brioche tostado. Pra quem quer emoção.</p>
+          <div class="menu-card-footer">
+            <div class="menu-card-price"><small>R$</small>36</div>
+            <button class="btn btn-primary btn-sm" data-item="Crispy Beast (R$ 36,00)" aria-label="Pedir Crispy Beast">
+              <i class="fa-brands fa-whatsapp"></i> Pedir agora
+            </button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Card 3: Batata Frita -->
+      <article class="menu-card reveal reveal-delay-3" aria-label="Batata Frita Brutal">
+        <div class="menu-card-img">
+          <img
+            src="https://images.unsplash.com/photo-1630384060421-cb20d0e0649d?w=600&auto=format&fit=crop&q=80"
+            alt="Batata frita crocante"
+            loading="lazy"
+          />
+        </div>
+        <div class="menu-card-body">
+          <h3 class="menu-card-name display">Batata Brutal</h3>
+          <p class="menu-card-desc">Palito grosso, crocante por fora, macia por dentro. Temperada com ervas finas e servida com molho chipotle.</p>
+          <div class="menu-card-footer">
+            <div class="menu-card-price"><small>R$</small>22</div>
+            <button class="btn btn-primary btn-sm" data-item="Batata Brutal (R$ 22,00)" aria-label="Pedir Batata Brutal">
+              <i class="fa-brands fa-whatsapp"></i> Pedir agora
+            </button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Card 4: Porção Mista -->
+      <article class="menu-card reveal reveal-delay-4" aria-label="Porção Mista">
+        <div class="menu-card-img">
+          <img
+            src="https://images.unsplash.com/photo-1639024471283-03518883512d?w=600&auto=format&fit=crop&q=80"
+            alt="Porção mista — batata frita e onion rings"
+            loading="lazy"
+          />
+        </div>
+        <div class="menu-card-body">
+          <h3 class="menu-card-name display">Porção Mista</h3>
+          <p class="menu-card-desc">Meia batata, meia onion rings, frango crocante. A escolha certa pra quem não consegue decidir.</p>
+          <div class="menu-card-footer">
+            <div class="menu-card-price"><small>R$</small>34</div>
+            <button class="btn btn-primary btn-sm" data-item="Porção Mista (R$ 34,00)" aria-label="Pedir Porção Mista">
+              <i class="fa-brands fa-whatsapp"></i> Pedir agora
+            </button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Card 5: Chopp Pilsen -->
+      <article class="menu-card reveal reveal-delay-5" aria-label="Chopp Pilsen">
+        <div class="menu-card-img">
+          <img
+            src="https://images.unsplash.com/photo-1608270586620-248524c67de9?w=600&auto=format&fit=crop&q=80"
+            alt="Chopp Pilsen gelado"
+            loading="lazy"
+          />
+        </div>
+        <div class="menu-card-body">
+          <h3 class="menu-card-name display">Chopp Pilsen</h3>
+          <p class="menu-card-desc">Gelado, encorpado e com aquela espuma perfeita. O acompanhamento obrigatório do seu hambúrguer.</p>
+          <div class="menu-card-footer">
+            <div class="menu-card-price"><small>R$</small>14</div>
+            <button class="btn btn-primary btn-sm" data-item="Chopp Pilsen (R$ 14,00)" aria-label="Pedir Chopp Pilsen">
+              <i class="fa-brands fa-whatsapp"></i> Pedir agora
+            </button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Card 6: Double Trouble -->
+      <article class="menu-card reveal" aria-label="Double Trouble">
+        <div class="menu-card-img">
+          <img
+            src="https://images.unsplash.com/photo-1586190848861-99aa4a171e90?w=600&auto=format&fit=crop&q=80"
+            alt="Double Trouble — hambúrguer duplo"
+            loading="lazy"
+          />
+          <span class="menu-card-badge">Novo</span>
+        </div>
+        <div class="menu-card-body">
+          <h3 class="menu-card-name display">Double Trouble</h3>
+          <p class="menu-card-desc">Dois blends 120g, dois queijos, molho especial defumado, pickles artesanais. Pra quem tem fome de verdade.</p>
+          <div class="menu-card-footer">
+            <div class="menu-card-price"><small>R$</small>42</div>
+            <button class="btn btn-primary btn-sm" data-item="Double Trouble (R$ 42,00)" aria-label="Pedir Double Trouble">
+              <i class="fa-brands fa-whatsapp"></i> Pedir agora
+            </button>
+          </div>
+        </div>
+      </article>
+
+    </div><!-- /menu-grid -->
+  </section>
+
+  <!-- ======================================================
+       DESTAQUES
+  ====================================================== -->
+  <section id="destaques" aria-labelledby="destaques-title">
+    <div class="destaques-inner">
+      <div class="destaques-text">
+        <div class="section-header reveal">
+          <span class="section-label">🔥 Destaque da casa</span>
+          <h2 class="section-title display" id="destaques-title">
+            Feito na hora.<br />Do seu jeito.
+          </h2>
+          <p class="section-subtitle" style="text-align:left; margin:0; margin-top:12px;">
+            Cada hambúrguer sai direto da chapa pra sua mão. Sem freezer, sem frescura — só ingrediente fresco de verdade.
+          </p>
+        </div>
+
+        <ul class="destaque-list reveal">
+          <li>
+            <span class="icon-box"><i class="fa-solid fa-fire-flame-curved"></i></span>
+            Smash na chapa de ferro fundido
+          </li>
+          <li>
+            <span class="icon-box"><i class="fa-solid fa-leaf"></i></span>
+            Ingredientes frescos todo dia
+          </li>
+          <li>
+            <span class="icon-box"><i class="fa-solid fa-bread-slice"></i></span>
+            Pão brioche artesanal
+          </li>
+          <li>
+            <span class="icon-box"><i class="fa-solid fa-star"></i></span>
+            Molhos exclusivos da casa
+          </li>
+        </ul>
+
+        <div class="reveal">
+          <button class="btn btn-primary" data-wpp="true">
+            <i class="fa-brands fa-whatsapp"></i>
+            Quero pedir agora!
+          </button>
+        </div>
+      </div>
+
+      <div class="destaques-visual reveal">
+        <div class="destaque-main-img">
+          <img
+            src="https://images.unsplash.com/photo-1550317138-10000687a72b?w=800&auto=format&fit=crop&q=80"
+            alt="Hambúrguer artesanal Brutus sendo preparado"
+            loading="lazy"
+          />
+        </div>
+
+        <div class="destaque-float-card" aria-hidden="true">
+          <span class="icon">⭐</span>
+          <div>
+            <div class="label">Avaliação média</div>
+            <div class="val">4.6 / 5.0</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================
+       DIFERENCIAIS
+  ====================================================== -->
+  <section id="diferenciais" aria-labelledby="diferenciais-title">
+    <div class="section-header reveal">
+      <span class="section-label">💪 Por que a gente?</span>
+      <h2 class="section-title display" id="diferenciais-title">
+        A diferença<br />que você sente
+      </h2>
+      <p class="section-subtitle">Não é só hambúrguer. É experiência.</p>
+    </div>
+
+    <div class="diferenciais-grid">
+      <div class="diferencial-card reveal reveal-delay-1">
+        <div class="diferencial-icon"><i class="fa-solid fa-seedling"></i></div>
+        <h3 class="diferencial-title display">Ingredientes Frescos</h3>
+        <p class="diferencial-desc">Selecionamos os melhores fornecedores locais. Nada de congelado, tudo fresco todo dia.</p>
+      </div>
+
+      <div class="diferencial-card reveal reveal-delay-2">
+        <div class="diferencial-icon"><i class="fa-solid fa-bolt"></i></div>
+        <h3 class="diferencial-title display">Preparo na Hora</h3>
+        <p class="diferencial-desc">Cada pedido é feito na hora. Do nada ao prato em minutos, com qualidade máxima.</p>
+      </div>
+
+      <div class="diferencial-card reveal reveal-delay-3">
+        <div class="diferencial-icon"><i class="fa-solid fa-motorcycle"></i></div>
+        <h3 class="diferencial-title display">Entrega Rápida</h3>
+        <p class="diferencial-desc">Delivery veloz na região. Seu hambúrguer chega quente e crocante na sua porta.</p>
+      </div>
+
+      <div class="diferencial-card reveal reveal-delay-4">
+        <div class="diferencial-icon"><i class="fa-solid fa-couch"></i></div>
+        <h3 class="diferencial-title display">Ambiente Top</h3>
+        <p class="diferencial-desc">Espaço aconchegante, trilha sonora incrível e ambiente para comer bem acompanhado.</p>
+      </div>
+
+      <div class="diferencial-card reveal reveal-delay-5">
+        <div class="diferencial-icon"><i class="fa-solid fa-heart"></i></div>
+        <h3 class="diferencial-title display">Ótimo Atendimento</h3>
+        <p class="diferencial-desc">Time apaixonado por hambúrguer. Aqui você é tratado como merece — com respeito e simpatia.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================
+       AVALIAÇÕES
+  ====================================================== -->
+  <section id="avaliacoes" aria-labelledby="avaliacoes-title">
+    <div class="section-header reveal">
+      <span class="section-label">⭐ Avaliações</span>
+      <h2 class="section-title display" id="avaliacoes-title">
+        O povo não mente
+      </h2>
+      <p class="section-subtitle">Mais de 125 avaliações verificadas no Google</p>
+    </div>
+
+    <!-- Pontuação geral -->
+    <div class="rating-hero reveal">
+      <div class="rating-score">
+        <div class="score-num" aria-label="Nota 4.6">0</div>
+        <div class="rating-stars" aria-label="5 estrelas">
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star-half-stroke"></i>
+        </div>
+        <div class="rating-count">Baseado em 125 avaliações</div>
+      </div>
+
+      <div class="rating-divider" aria-hidden="true"></div>
+
+      <div class="rating-badges">
+        <div class="rating-badge"><i class="fa-solid fa-check-circle"></i> Sabor excepcional</div>
+        <div class="rating-badge"><i class="fa-solid fa-check-circle"></i> Entrega no tempo certo</div>
+        <div class="rating-badge"><i class="fa-solid fa-check-circle"></i> Atendimento impecável</div>
+        <div class="rating-badge"><i class="fa-solid fa-check-circle"></i> Ambiente agradável</div>
+      </div>
+    </div>
+
+    <!-- Cards de reviews -->
+    <div class="reviews-grid">
+      <article class="review-card reveal reveal-delay-1">
+        <div class="rating-stars" aria-label="5 estrelas">
+          <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+        </div>
+        <p class="review-text">
+          "Melhor hambúrguer que comi em Pinhais, sem dúvida. O Brutus Smash é absurdo — a carne fica com aquela crosta perfeita e o cheddar derrete do jeito certo. Voltei três vezes em uma semana só."
+        </p>
+        <div class="review-author">
+          <div class="review-avatar" aria-hidden="true">RM</div>
+          <div>
+            <div class="review-name">Rafael M.</div>
+            <div class="review-meta">Cliente fiel · há 2 semanas</div>
+          </div>
+        </div>
+      </article>
+
+      <article class="review-card reveal reveal-delay-2">
+        <div class="rating-stars" aria-label="5 estrelas">
+          <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+        </div>
+        <p class="review-text">
+          "Pedi delivery e o hambúrguer chegou quente e crocante — coisa rara! Embalagem caprichada, tempo de entrega rápido e ainda mandaram um bilhetinho. Detalhe que faz a diferença. Nota 10!"
+        </p>
+        <div class="review-author">
+          <div class="review-avatar" aria-hidden="true">JK</div>
+          <div>
+            <div class="review-name">Juliana K.</div>
+            <div class="review-meta">Via Google Maps · há 1 mês</div>
+          </div>
+        </div>
+      </article>
+
+      <article class="review-card reveal reveal-delay-3">
+        <div class="rating-stars" aria-label="5 estrelas">
+          <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+        </div>
+        <p class="review-text">
+          "Fui com minha namorada e ficamos apaixonados no lugar. Ambiente incrível, música boa, atendimento super atencioso. O Double Trouble justifica o nome. Recomendo demais pra quem curte um bom hambúrguer!"
+        </p>
+        <div class="review-author">
+          <div class="review-avatar" aria-hidden="true">LS</div>
+          <div>
+            <div class="review-name">Lucas S.</div>
+            <div class="review-meta">Visitou o local · há 3 semanas</div>
+          </div>
+        </div>
+      </article>
+
+      <article class="review-card reveal reveal-delay-4">
+        <div class="rating-stars" aria-label="4 estrelas">
+          <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          <i class="fa-regular fa-star"></i>
+        </div>
+        <p class="review-text">
+          "A batata frita é criminosa no bom sentido! Crocante, temperada na medida certa. Pedi junto com o Crispy Beast e foi um dos melhores combos que já comi. Preço justo pro que entrega!"
+        </p>
+        <div class="review-author">
+          <div class="review-avatar" aria-hidden="true">AC</div>
+          <div>
+            <div class="review-name">Ana C.</div>
+            <div class="review-meta">Cliente frequente · há 1 semana</div>
+          </div>
+        </div>
+      </article>
+
+      <article class="review-card reveal reveal-delay-5">
+        <div class="rating-stars" aria-label="5 estrelas">
+          <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+        </div>
+        <p class="review-text">
+          "O chopp Pilsen de lá é gelado como deve ser. Combinei com o Brutus Smash e saí feliz da vida. Equipe super simpática, você se sente em casa. Esse lugar vai longe!"
+        </p>
+        <div class="review-author">
+          <div class="review-avatar" aria-hidden="true">PT</div>
+          <div>
+            <div class="review-name">Pedro T.</div>
+            <div class="review-meta">Via Google · há 2 meses</div>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ======================================================
+       CTA
+  ====================================================== -->
+  <section id="cta" aria-label="Chamada para ação">
+    <h2 class="cta-title display">
+      Tá com fome?<br />
+      Faz teu pedido<br />
+      agora!
+    </h2>
+    <p class="cta-sub">Em menos de 5 segundos você já tá no nosso WhatsApp.</p>
+    <div class="cta-btn-wrap">
+      <button class="btn btn-whatsapp" data-wpp="true" aria-label="Pedir pelo WhatsApp">
+        <i class="fa-brands fa-whatsapp" style="font-size:20px;"></i>
+        Pedir no WhatsApp
+      </button>
+    </div>
+  </section>
+
+  <!-- ======================================================
+       CONTATO
+  ====================================================== -->
+  <section id="contato" aria-labelledby="contato-title">
+    <div class="section-header reveal">
+      <span class="section-label">📍 Onde estamos</span>
+      <h2 class="section-title display" id="contato-title">
+        Vem nos<br />visitar
+      </h2>
+    </div>
+
+    <div class="contato-grid">
+      <div class="contato-info">
+
+        <div class="contato-item reveal">
+          <div class="ci-icon" aria-hidden="true"><i class="fa-solid fa-location-dot"></i></div>
+          <div>
+            <h4>Endereço</h4>
+            <p>R. República Dominicana, 529<br />Centro, Pinhais - PR</p>
+          </div>
+        </div>
+
+        <div class="contato-item reveal reveal-delay-1">
+          <div class="ci-icon" aria-hidden="true"><i class="fa-solid fa-phone"></i></div>
+          <div>
+            <h4>Telefone / WhatsApp</h4>
+            <a href="tel:+5541995802519">(41) 99580-2519</a>
+          </div>
+        </div>
+
+        <div class="contato-item reveal reveal-delay-2">
+          <div class="ci-icon" aria-hidden="true"><i class="fa-solid fa-clock"></i></div>
+          <div>
+            <h4>Horário de funcionamento</h4>
+            <p>Terça a domingo<br />18:00 às 22:30</p>
+            <div class="status-badge">Aberto agora</div>
+          </div>
+        </div>
+
+        <div class="contato-actions reveal reveal-delay-3">
+          <a href="tel:+5541995802519" class="btn-call" data-call="true" aria-label="Ligar agora">
+            <i class="fa-solid fa-phone"></i>
+            Ligar agora
+          </a>
+          <a href="#" class="btn-wpp-contact" data-wpp="true" aria-label="Chamar no WhatsApp">
+            <i class="fa-brands fa-whatsapp"></i>
+            Chamar no WhatsApp
+          </a>
+        </div>
+
+      </div>
+
+      <!-- Mapa Google -->
+      <div class="mapa-wrapper reveal" aria-label="Localização no mapa">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3601.9!2d-49.19!3d-25.43!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94dcf6a5b5b5b5b5%3A0x0!2sR.+Rep%C3%BAblica+Dominicana%2C+529+-+Centro%2C+Pinhais+-+PR!5e0!3m2!1spt-BR!2sbr!4v1700000000000!5m2!1spt-BR!2sbr&q=R.+República+Dominicana,+529+-+Centro,+Pinhais+-+PR,+Brasil"
+          title="Localização da Brutus Hamburgueria no Google Maps"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+        ></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================
+       FOOTER
+  ====================================================== -->
+  <footer>
+    <div class="footer-logo">BRUT<span>US</span></div>
+    <p class="footer-tagline">O hambúrguer que você respeita 🍔</p>
+
+    <nav class="footer-links" aria-label="Links do rodapé">
+      <a href="#cardapio">Cardápio</a>
+      <a href="#destaques">Destaques</a>
+      <a href="#diferenciais">Sobre</a>
+      <a href="#avaliacoes">Avaliações</a>
+      <a href="#contato">Contato</a>
+    </nav>
+
+    <p class="footer-copy">© 2024 Brutus Hamburgueria · Pinhais - PR · Todos os direitos reservados.</p>
+  </footer>
+
+  <!-- ======================================================
+       BOTÃO FLUTUANTE WHATSAPP
+  ====================================================== -->
+  <a
+    href="#"
+    class="whatsapp-float"
+    data-wpp="true"
+    aria-label="Falar pelo WhatsApp"
+    role="button"
+  >
+    <i class="fa-brands fa-whatsapp"></i>
+    <span class="wpp-tooltip">Pedir agora!</span>
+  </a>
+
+  <!-- JS -->
+  <script src="script.js"></script>
+</body>
+</html>
